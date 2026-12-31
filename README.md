@@ -2,13 +2,11 @@
 Backend for a personal budgeting web app
 
 ## Стек
-___
 **Язык и платформа** - Java 25, Spring Boot 4.2.1\
 **База данных** - PostgreSQL, Spring Data JPA, Liquibase\
 **Инфраструктура и Сборка** - Docker Compose, Maven 
 
 ## Маршруты
-___
 #### Категории **/api/v1/categories**
 GET / - получить список всех категорий\
 GET /{id} - получить категорию по id\
