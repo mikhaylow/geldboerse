@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: classpath:db/changelog/changeset/001-create-categories.sql
+  - include:
+      file: classpath:db/changelog/changeset/002-create-transactions.sql
+  - include:
+      file: classpath:db/changelog/changeset/003-init-categories.sql
